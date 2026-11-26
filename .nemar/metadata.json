@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Peng Ding": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/st526bwmkc",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1007/s11571-025-10274-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001000",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001000",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data for Handwriting Imagery(LTVA&HTVA)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "76.27 MB (9 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of handwriting imagery (HWI) recorded for a non-invasive brain-computer interface paradigm. The paradigm is based on a temporal variation abundance scale, with low (LTVA) and high (HTVA) conditions. Participants had no history of mental illness, and the data support research on HWI encoding and decoding.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "handwriting imagery"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "temporal variation abundance"
+    },
+    {
+      "term": "neural decoding"
+    }
+  ],
+  "source_hash": "9ab89dab6412c490f012d5d860e0ae37ead86f3d5465fafb2ac72421c8f5f514"
+}
