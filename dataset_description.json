@@ -1,0 +1,24 @@
+{
+  "Name": "Data for Handwriting Imagery(LTVA&HTVA)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Peng Ding"
+  ],
+  "EthicsApprovals": [
+    "All participants had no history of mental illness, provided informed consent, and the study received approval from the Medical Ethics Committee of Kunming University of Science and Technology. (oa_pdf:https://www.researchsquare.com/article/rs-5350539/latest.pdf (doi:10.1007/s11571-025-10274-6))"
+  ],
+  "ReferencesAndLinks": [
+    "https://data.mendeley.com/datasets/st526bwmkc/1",
+    "https://doi.org/10.1007/s11571-025-10274-6"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/st526bwmkc/1",
+      "DOI": "doi:10.17632/st526bwmkc"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

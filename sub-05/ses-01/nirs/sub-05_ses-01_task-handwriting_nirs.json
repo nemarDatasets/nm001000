@@ -1,0 +1,10 @@
+{
+  "TaskName": "handwriting",
+  "SamplingFrequency": 20.0,
+  "NIRSChannelCount": 6,
+  "NIRSSourceOptodeCount": 5,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 2248.55,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 3
+}
