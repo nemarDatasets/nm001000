@@ -1,10 +1,10 @@
 name	type	source	detector	wavelength_nominal	units	status
 S5_D6 hbo	NIRSCWHBO	S5	D6	n/a	n/a	good
 S5_D6 hbr	NIRSCWHBR	S5	D6	n/a	n/a	good
-S5_D6 hbt	MISC	S5	D6	n/a	n/a	good
 S5_D7 hbo	NIRSCWHBO	S5	D7	n/a	n/a	good
 S5_D7 hbr	NIRSCWHBR	S5	D7	n/a	n/a	good
-S5_D7 hbt	MISC	S5	D7	n/a	n/a	good
 S5_D8 hbo	NIRSCWHBO	S5	D8	n/a	n/a	good
 S5_D8 hbr	NIRSCWHBR	S5	D8	n/a	n/a	good
+S5_D6 hbt	MISC	S5	D6	n/a	n/a	good
+S5_D7 hbt	MISC	S5	D7	n/a	n/a	good
 S5_D8 hbt	MISC	S5	D8	n/a	n/a	good
