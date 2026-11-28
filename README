@@ -1,13 +1,46 @@
 # Data for Handwriting Imagery(LTVA&HTVA)
 
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+NEMAR BIDS-NIRS copy of a public data release (Mendeley Data st526bwmkc), converted to SNIRF. Please cite the original release and paper.
 
-## Source & Attribution
+## Dataset type: derivative
 
-- **Source URL:** https://data.mendeley.com/datasets/st526bwmkc/1
-- **Source DOI:** 10.17632/st526bwmkc
-- **License:** CC-BY-4.0
+- The release holds hemoglobin concentration tables (HbO, HbR, HbT), not raw intensities.
+- dataset_description.json therefore says DatasetType "derivative".
 
-## Ethics Approval
+## Processing applied before release (as described by the source)
 
-> All participants had no history of mental illness, provided informed consent, and the study received approval from the Medical Ethics Committee of Kunming University of Science and Technology. (oa_pdf:https://www.researchsquare.com/article/rs-5350539/latest.pdf (doi:10.1007/s11571-025-10274-6))
+- The release does not describe how the concentrations were computed or whether they were filtered. The associated paper says only: "EEG and fNIRS data were collected and preprocessed".
+- Device, from the paper: "The device of fNIRS acquisition is a portable 16 channel (China Danyang Huichuang Nir Smart) with a sampling frequency of 20Hz". The sampling frequency of each recording here is read from the Parameter sheet of its workbook (20, 25 or 50 Hz), which does not always equal the paper's 20 Hz.
+
+## Contents of this copy
+
+- 8 recordings from 8 of the release's concentration workbooks (a ninth workbook is an exact duplicate of another and is left out), from about 2 to 40 minutes.
+- Grouping into 5 participants and sessions was done by the converter from the letter codes in the source file names (for example two workbooks with the same code are two sessions of one participant). The release has no participant table, so this grouping is an inference and is not confirmed by the source. The source file names are not reproduced here because they look like participant initials.
+- Task labels `handwriting` and `rest` were chosen by the converter (`rest` for the workbook whose name carries the extra letters 'rs'); the release does not label the recordings. events.tsv holds the marker columns of the workbooks.
+- Not included: the EEG .mat files, the questionnaire (scale) spreadsheets and the online-test files of the Mendeley record.
+
+## Channels, optodes and units
+
+- Source-detector pairs (S<i>-D<j>) are the column headers of the release workbooks. HbT columns are typed MISC (BIDS has no type for total hemoglobin).
+- optodes.tsv coordinates are n/a; the paper shows the layout only as a figure.
+- Units: not stated by the release; channels.tsv units are n/a.
+
+## Source and licence
+
+- Repository: Mendeley Data, https://data.mendeley.com/datasets/st526bwmkc/1 (doi:10.17632/st526bwmkc.1), "Data for Handwriting Imagery(LTVA&HTVA)", contributor Peng Ding
+- Licence stated by Mendeley Data: CC BY 4.0
+- Associated paper (not linked in the Mendeley record; matched by author, title terms LTVA/HTVA and content): Ding P, et al. HWI encoding/decoding of a non-invasive HWI-BCI paradigm based on temporal variation abundance scale. Cogn Neurodyn. doi:10.1007/s11571-025-10274-6
+
+## Ethics
+
+- "All participants had no history of mental illness, provided informed consent, and the study received approval from the Medical Ethics Committee of Kunming University of Science and Technology." (preprint of the paper, Research Square rs-5350539)
+
+## Not stated by the source / not in the release
+
+- Participant table, task labels per recording, optode coordinates, units and processing steps.
+
+## Conversion notes
+
+- Workbook columns were written to SNIRF as processed HbO/HbR/HbT (dataType 99999); values are unchanged.
+- No wavelengths are stored in the SNIRF files because the release holds concentrations, not intensities; readers that require wavelengths (for example mne.io.read_raw_snirf) will not open them, h5py or a SNIRF library will.
+- Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).

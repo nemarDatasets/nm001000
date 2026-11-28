@@ -1,2 +1,5 @@
+1.0.1 2026-11-28
+  - DatasetType set to derivative: the release holds hemoglobin concentration tables; what the source says (and does not say) about processing is in GeneratedBy and README.
+  - README rewritten from the source; participant/session grouping and task labels identified as the converter's inference.
 1.0.0 2026-11-26
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

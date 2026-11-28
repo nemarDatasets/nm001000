@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
   "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "The source file stores no optode positions; optodes.tsv coordinates are n/a."
+  "NIRSCoordinateSystemDescription": "The release stores no optode positions; optodes.tsv coordinates are n/a. Source-detector pair names are the column headers of the release workbooks."
 }

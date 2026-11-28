@@ -1,14 +1,14 @@
 {
   "Name": "Data for Handwriting Imagery(LTVA&HTVA)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
     "Peng Ding"
   ],
   "EthicsApprovals": [
-    "All participants had no history of mental illness, provided informed consent, and the study received approval from the Medical Ethics Committee of Kunming University of Science and Technology. (oa_pdf:https://www.researchsquare.com/article/rs-5350539/latest.pdf (doi:10.1007/s11571-025-10274-6))"
+    "All participants had no history of mental illness, provided informed consent, and the study received approval from the Medical Ethics Committee of Kunming University of Science and Technology. (Ding et al., preprint of doi:10.1007/s11571-025-10274-6, Research Square rs-5350539, section II.A)"
   ],
   "ReferencesAndLinks": [
     "https://data.mendeley.com/datasets/st526bwmkc/1",
@@ -20,5 +20,15 @@
       "DOI": "doi:10.17632/st526bwmkc"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the Mendeley Data release (doi:10.17632/st526bwmkc.1) and the associated paper (doi:10.1007/s11571-025-10274-6).",
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Hemoglobin concentration exports as released on Mendeley Data (*conc.xlsx workbooks with HbO/HbR/HbT columns per source-detector pair and a Parameter sheet giving the sampling frequency); this copy converts the released concentration tables, not raw intensities. The release does not describe the conversion from intensity or any filtering. The associated paper says only that 'EEG and fNIRS data were collected and preprocessed'."
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS converter",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
+    }
+  ]
 }
