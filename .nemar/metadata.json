@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data for Handwriting Imagery(LTVA&HTVA)",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release of functional near-infrared spectroscopy recordings collected during handwriting imagery, used in a non-invasive handwriting imagery brain-computer interface paradigm based on a temporal variation abundance scale (LTVA/HTVA). It contains hemoglobin concentration tables (HbO, HbR, HbT) from a 16-channel portable fNIRS device, covering 8 recordings grouped into 5 participants, including handwriting and rest tasks. The data are derivatives, since they are concentrations rather than raw intensities.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Peng Ding": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "handwriting imagery"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "temporal variation abundance"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/st526bwmkc",
@@ -24,16 +51,18 @@
       "identifier": "https://nemar.org/dataset/nm001000",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/st526bwmkc.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "Data for Handwriting Imagery(LTVA&HTVA)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "76.27 MB (9 files)"
   ],
@@ -43,26 +72,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset of handwriting imagery (HWI) recorded for a non-invasive brain-computer interface paradigm. The paradigm is based on a temporal variation abundance scale, with low (LTVA) and high (HTVA) conditions. Participants had no history of mental illness, and the data support research on HWI encoding and decoding.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "handwriting imagery"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "temporal variation abundance"
-    },
-    {
-      "term": "neural decoding"
-    }
-  ],
-  "source_hash": "9ab89dab6412c490f012d5d860e0ae37ead86f3d5465fafb2ac72421c8f5f514"
+  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart), reported at 20 Hz in the paper. The sampling rates read from the released workbooks are 20, 25 or 50 Hz. Hemoglobin concentration workbooks were converted to SNIRF without further signal processing.",
+  "source_hash": "d6959b9e66ce94a981a430d4d5b10f3587233209b8b8b19d1d1d6f06f13533aa"
 }
