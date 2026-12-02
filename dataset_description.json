@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "Authors": [
     "Peng Ding"
   ],
@@ -17,7 +17,7 @@
   "SourceDatasets": [
     {
       "URL": "https://data.mendeley.com/datasets/st526bwmkc/1",
-      "DOI": "doi:10.17632/st526bwmkc"
+      "DOI": "10.17632/st526bwmkc"
     }
   ],
   "HowToAcknowledge": "Please cite the Mendeley Data release (doi:10.17632/st526bwmkc.1) and the associated paper (doi:10.1007/s11571-025-10274-6).",

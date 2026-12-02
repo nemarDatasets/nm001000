@@ -12,6 +12,17 @@ NEMAR BIDS-NIRS copy of a public data release (Mendeley Data st526bwmkc), conver
 - The release does not describe how the concentrations were computed or whether they were filtered. The associated paper says only: "EEG and fNIRS data were collected and preprocessed".
 - Device, from the paper: "The device of fNIRS acquisition is a portable 16 channel (China Danyang Huichuang Nir Smart) with a sampling frequency of 20Hz". The sampling frequency of each recording here is read from the Parameter sheet of its workbook (20, 25 or 50 Hz), which does not always equal the paper's 20 Hz.
 
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All participants had no history of mental illness, provided informed consent, and the study received approval from the Medical Ethics Committee of Kunming University of Science and Technology. (Ding et al., preprint of doi:10.1007/s11571-025-10274-6, Research Square rs-5350539, section II.A).
+
+
+## At a glance
+
+- 5 participant(s); 8 SNIRF recording(s); task(s): handwriting, rest; sampling 25.0 Hz (conversion is signal-identical; details in Conversion below).
+
 ## Contents of this copy
 
 - 8 recordings from 8 of the release's concentration workbooks (a ninth workbook is an exact duplicate of another and is left out), from about 2 to 40 minutes.
@@ -24,6 +35,11 @@ NEMAR BIDS-NIRS copy of a public data release (Mendeley Data st526bwmkc), conver
 - Source-detector pairs (S<i>-D<j>) are the column headers of the release workbooks. HbT columns are typed MISC (BIDS has no type for total hemoglobin).
 - optodes.tsv coordinates are n/a; the paper shows the layout only as a figure.
 - Units: not stated by the release; channels.tsv units are n/a.
+
+
+## Citation and contact
+
+Peng Ding. "Data for Handwriting Imagery(LTVA&HTVA)". https://data.mendeley.com/datasets/st526bwmkc/1. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source and licence
 
