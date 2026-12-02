@@ -13,9 +13,9 @@ NEMAR BIDS-NIRS copy of a public data release (Mendeley Data st526bwmkc), conver
 - Device, from the paper: "The device of fNIRS acquisition is a portable 16 channel (China Danyang Huichuang Nir Smart) with a sampling frequency of 20Hz". The sampling frequency of each recording here is read from the Parameter sheet of its workbook (20, 25 or 50 Hz), which does not always equal the paper's 20 Hz.
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the upstream Mendeley Data record doi:10.17632/st526bwmkc.1, Creative Commons Attribution 4.0 International).
 - Ethics approvals recorded in dataset_description.json: All participants had no history of mental illness, provided informed consent, and the study received approval from the Medical Ethics Committee of Kunming University of Science and Technology. (Ding et al., preprint of doi:10.1007/s11571-025-10274-6, Research Square rs-5350539, section II.A).
 
 
@@ -55,7 +55,7 @@ Peng Ding. "Data for Handwriting Imagery(LTVA&HTVA)". https://data.mendeley.com/
 
 - Participant table, task labels per recording, optode coordinates, units and processing steps.
 
-## Conversion notes
+## Conversion
 
 - Workbook columns were written to SNIRF as processed HbO/HbR/HbT (dataType 99999); values are unchanged.
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
