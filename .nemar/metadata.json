@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for Handwriting Imagery(LTVA&HTVA)",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) hemoglobin concentration recordings (HbO, HbR, HbT) collected during handwriting imagery tasks and rest, associated with a non-invasive handwriting imagery brain-computer interface paradigm based on a temporal variation abundance scale (LTVA and HTVA). It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, comprising 8 recordings from 5 inferred participants. Concentration tables are provided as released, without additional signal processing.",
-  "methods_description": "fNIRS data were acquired with a portable 16-channel device (Danyang Huichuang Nir Smart) at a nominal 20 Hz sampling frequency; recordings in the release have sampling rates of 20, 25 or 50 Hz. The release provides hemoglobin concentration tables per source-detector pair, which were converted to SNIRF without altering values.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release of functional near-infrared spectroscopy recordings from a handwriting imagery brain-computer interface paradigm based on a temporal variation abundance scale (LTVA and HTVA). It contains processed hemoglobin concentration tables (HbO, HbR, HbT) from 5 participants across 8 recordings, with handwriting and rest tasks. The signals are unchanged from the original release.",
+  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart) at a nominal sampling frequency of 20 Hz. Recorded sampling rates in the released workbooks varied between 20, 25 and 50 Hz. Hemoglobin concentration workbooks were converted to SNIRF without any added signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,10 +26,10 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "motor imagery"
+      "term": "temporal variation abundance"
     },
     {
-      "term": "temporal variation abundance"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -73,5 +73,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "81b707bc3501517189f5699d4ce7c50641f4f448529855e4e0e87ddfd3c6d145"
+  "source_hash": "cfa7faf30cd0619f5ae52199981bb5ea652cad9b22cc097a381e1dbc1f908d08"
 }
