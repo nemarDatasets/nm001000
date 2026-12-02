@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for Handwriting Imagery(LTVA&HTVA)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release of functional near-infrared spectroscopy recordings from a handwriting imagery brain-computer interface paradigm based on a temporal variation abundance scale (LTVA and HTVA). It contains processed hemoglobin concentration tables (HbO, HbR, HbT) from 5 participants across 8 recordings, with handwriting and rest tasks. The signals are unchanged from the original release.",
-  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart) at a nominal sampling frequency of 20 Hz. Recorded sampling rates in the released workbooks varied between 20, 25 and 50 Hz. Hemoglobin concentration workbooks were converted to SNIRF without any added signal processing.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release containing fNIRS hemoglobin concentration recordings (HbO, HbR, HbT) from a handwriting imagery brain-computer interface study. The study used a temporal variation abundance scale (LTVA and HTVA) paradigm. The copy includes 8 recordings from 5 inferred participants across handwriting and rest tasks, with concentration tables converted without additional signal processing.",
+  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart) at a nominal 20 Hz sampling frequency. The recordings here have sampling rates of 20, 25 or 50 Hz, read from each workbook. The released hemoglobin concentration tables were converted to SNIRF without changing any values.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,19 +17,16 @@
       "term": "handwriting imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "hemoglobin concentration"
     },
     {
-      "term": "temporal variation abundance"
+      "term": "SNIRF"
     },
     {
-      "term": "SNIRF"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -73,5 +70,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "cfa7faf30cd0619f5ae52199981bb5ea652cad9b22cc097a381e1dbc1f908d08"
+  "source_hash": "434745ef5260881b9b32047350402208471ba20f20d2887455e513ff7ee4939f"
 }
