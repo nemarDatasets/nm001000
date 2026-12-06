@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for Handwriting Imagery(LTVA&HTVA)",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release containing fNIRS hemoglobin concentration recordings (HbO, HbR, HbT) from a handwriting imagery brain-computer interface study. The study used a temporal variation abundance scale (LTVA and HTVA) paradigm. The copy includes 8 recordings from 5 inferred participants across handwriting and rest tasks, with concentration tables converted without additional signal processing.",
-  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart) at a nominal 20 Hz sampling frequency. The recordings here have sampling rates of 20, 25 or 50 Hz, read from each workbook. The released hemoglobin concentration tables were converted to SNIRF without changing any values.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings of handwriting imagery, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. It contains hemoglobin concentration tables (HbO, HbR, HbT) from 5 participants across 8 recordings covering handwriting and rest tasks. The data were collected for a handwriting imagery brain-computer interface paradigm based on a temporal variation abundance scale (LTVA and HTVA).",
+  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart), nominally sampled at 20 Hz. Recordings in the release have sampling rates of 20, 25 or 50 Hz. The release provides hemoglobin concentration tables, and the converter wrote them to SNIRF without changing any values.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,10 +23,12 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "SNIRF"
+      "term": "temporal variation abundance"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -70,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "434745ef5260881b9b32047350402208471ba20f20d2887455e513ff7ee4939f"
+  "source_hash": "0766c0aa8f345f6a75c63968bb7be7a43128358ab909fd411848edb92e95b2c1"
 }
