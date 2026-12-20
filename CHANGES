@@ -1,3 +1,6 @@
+1.0.6	2026-12-20
+  - Reconciled README sampling-rate summary with BIDS sidecars (three recordings at 20 Hz, four at 25 Hz, one at 50 Hz).
+
 1.0.5 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
 
