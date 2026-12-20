@@ -1,5 +1,5 @@
 {
-  "Name": "Data for Handwriting Imagery(LTVA&HTVA)",
+  "Name": "Data for Handwriting Imagery(LTVA&amp;HTVA)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -17,7 +17,8 @@
   "SourceDatasets": [
     {
       "URL": "https://data.mendeley.com/datasets/st526bwmkc/1",
-      "DOI": "10.17632/st526bwmkc"
+      "DOI": "10.17632/st526bwmkc",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the Mendeley Data release (doi:10.17632/st526bwmkc.1) and the associated paper (doi:10.1007/s11571-025-10274-6).",
