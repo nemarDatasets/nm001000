@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for Handwriting Imagery(LTVA&HTVA)",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings of handwriting imagery, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release. It contains hemoglobin concentration tables (HbO, HbR, HbT) from 5 participants across 8 recordings covering handwriting and rest tasks. The data were collected for a handwriting imagery brain-computer interface paradigm based on a temporal variation abundance scale (LTVA and HTVA).",
-  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart), nominally sampled at 20 Hz. Recordings in the release have sampling rates of 20, 25 or 50 Hz. The release provides hemoglobin concentration tables, and the converter wrote them to SNIRF without changing any values.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release of functional near-infrared spectroscopy recordings from a handwriting imagery brain-computer interface study. It contains hemoglobin concentration tables (HbO, HbR, HbT) from 5 participants across 8 recordings, covering handwriting and rest tasks. The data accompany a study on encoding and decoding handwriting imagery using a temporal variation abundance scale.",
+  "methods_description": "fNIRS data were acquired with a portable 16-channel device (Danyang Huichuang Nir Smart), with a nominal sampling frequency of 20 Hz. Recorded sampling rates in the release vary between 20, 25 and 50 Hz. The release provides hemoglobin concentration exports, which were converted to SNIRF without added signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,12 +23,12 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "temporal variation abundance"
+      "term": "SNIRF"
     },
     {
-      "term": "Brain-Computer Interfaces",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0766c0aa8f345f6a75c63968bb7be7a43128358ab909fd411848edb92e95b2c1"
+  "source_hash": "fee37770b2218931aa0629f780b70226df088a3ffc13ebb2e8629ac25a65552e"
 }
