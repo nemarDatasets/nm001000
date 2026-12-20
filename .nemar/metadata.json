@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data for Handwriting Imagery(LTVA&HTVA)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release of functional near-infrared spectroscopy recordings from a handwriting imagery brain-computer interface study. It contains hemoglobin concentration tables (HbO, HbR, HbT) from 5 participants across 8 recordings, covering handwriting and rest tasks. The data accompany a study on encoding and decoding handwriting imagery using a temporal variation abundance scale.",
-  "methods_description": "fNIRS data were acquired with a portable 16-channel device (Danyang Huichuang Nir Smart), with a nominal sampling frequency of 20 Hz. Recorded sampling rates in the release vary between 20, 25 and 50 Hz. The release provides hemoglobin concentration exports, which were converted to SNIRF without added signal processing.",
+  "title": "Data for Handwriting Imagery(LTVA&amp;HTVA)",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release of functional near-infrared spectroscopy recordings collected during handwriting imagery tasks and rest. It contains processed hemoglobin concentration time series (HbO, HbR, HbT) from 5 participants across 8 recordings, sampled at 20, 25 or 50 Hz. The data support research on handwriting imagery brain-computer interfaces based on a temporal variation abundance scale.",
+  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart) at a nominal sampling frequency of 20 Hz. The released hemoglobin concentration workbooks were converted to SNIRF without signal processing. Recording sampling rates were read from each workbook and ranged from 20 to 50 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -40,7 +40,7 @@
     {
       "identifier": "10.1007/s11571-025-10274-6",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001000",
@@ -72,5 +72,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fee37770b2218931aa0629f780b70226df088a3ffc13ebb2e8629ac25a65552e"
+  "source_hash": "3b81f5afa3a41f5a0313a55d6947d38541edd3d4ffae7a10c927b485d0cd7d06"
 }
