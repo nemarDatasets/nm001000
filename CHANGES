@@ -2,7 +2,7 @@
   - Reconciled README sampling-rate summary with BIDS sidecars (three recordings at 20 Hz, four at 25 Hz, one at 50 Hz).
 
 1.0.5 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper (enrich_events).
 
 1.0.4 2026-12-02
   - Remove false no-licence boilerplate from README (upstream release is CC-BY-4.0) and align Conversion section heading.
