@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data for Handwriting Imagery(LTVA&amp;HTVA)",
-  "description": "Hemoglobin concentration recordings (HbO, HbR, HbT) from a portable 16-channel fNIRS system acquired during handwriting imagery tasks and rest, from a handwriting imagery brain-computer interface study using a temporal variation abundance scale (LTVA and HTVA). This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, covering 5 participants and 8 recordings. The data are concentration tables rather than raw intensities.",
-  "methods_description": "fNIRS was acquired with a portable 16-channel device (Danyang Huichuang Nir Smart) at a nominal sampling frequency of 20 Hz. The per-recording rates in the release are 20, 25 or 50 Hz. Hemoglobin concentration workbooks were converted to SNIRF without any added signal processing.",
+  "description": "A NEMAR BIDS-NIRS conversion (SNIRF) of a public Mendeley Data release of fNIRS recordings from a handwriting imagery (HWI) brain-computer interface paradigm based on a temporal variation abundance scale (LTVA and HTVA). The dataset holds hemoglobin concentration tables (HbO, HbR, HbT) from 5 participants across 8 recordings of handwriting and rest tasks. The recordings were acquired with a portable 16-channel fNIRS device. Values are unchanged from the source release.",
+  "methods_description": "fNIRS was acquired with a portable 16-channel device (China Danyang Huichuang Nir Smart), nominally at 20 Hz. The recordings in this copy have sampling rates of 20, 25 or 50 Hz, read from each workbook's Parameter sheet. Hemoglobin concentration workbooks were converted to SNIRF without any added signal processing.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,10 +17,7 @@
       "term": "handwriting imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "hemoglobin concentration"
@@ -65,13 +62,14 @@
     "nirs"
   ],
   "sizes": [
-    "156 MB (17 files)"
+    "79.38 MB (9 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c81095fdec01956075130bf5fe30c8a1ba4232ea019abd1b516f23ec83da57af"
+  "source_hash": "6f8f3670290221d08210555697e700b8e81839e723d5f13540e7dc310de4ca2e"
 }
